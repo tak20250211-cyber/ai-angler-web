@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "regions": [
+    {
+      "id": "suruga_bay",
+      "name": "駿河湾",
+      "prefectures": [
+        "静岡県"
+      ],
+      "center": {
+        "lat": 34.97,
+        "lng": 138.45
+      },
+      "tier": "detailed",
+      "file": "suruga_bay.json"
+    },
+    {
+      "id": "enshu",
+      "name": "遠州・浜名湖",
+      "prefectures": [
+        "静岡県"
+      ],
+      "center": {
+        "lat": 34.66,
+        "lng": 137.78
+      },
+      "tier": "detailed",
+      "file": "enshu.json"
+    },
+    {
+      "id": "ise_bay",
+      "name": "伊勢湾・三河湾",
+      "prefectures": [
+        "愛知県",
+        "三重県"
+      ],
+      "center": {
+        "lat": 34.9,
+        "lng": 136.85
+      },
+      "tier": "detailed",
+      "file": "ise_bay.json"
+    },
+    {
+      "id": "tokyo_bay",
+      "name": "東京湾",
+      "prefectures": [
+        "東京都",
+        "神奈川県"
+      ],
+      "center": {
+        "lat": 35.45,
+        "lng": 139.75
+      },
+      "tier": "detailed",
+      "file": "tokyo_bay.json"
+    },
+    {
+      "id": "sagami_bay",
+      "name": "相模湾",
+      "prefectures": [
+        "神奈川県"
+      ],
+      "center": {
+        "lat": 35.25,
+        "lng": 139.3
+      },
+      "tier": "detailed",
+      "file": "sagami_bay.json"
+    },
+    {
+      "id": "fuji_freshwater",
+      "name": "富士・箱根の湖と管理釣り場",
+      "prefectures": [
+        "静岡県",
+        "神奈川県",
+        "山梨県"
+      ],
+      "center": {
+        "lat": 35.3,
+        "lng": 138.92
+      },
+      "tier": "detailed",
+      "file": "fuji_freshwater.json"
+    }
+  ]
+}
