@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PinShare プライバシーポリシー</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto; padding: 24px 20px 64px; max-width: 760px;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.8; color: #1a1a1a; background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #14131f; }
+    a { color: #6fd3ef; }
+    .note { background: #1f1c33; }
+  }
+  h1 { font-size: 22px; margin: 0 0 4px; color: #232052; }
+  @media (prefers-color-scheme: dark) { h1, h2 { color: #8fd7ee; } }
+  h2 { font-size: 16px; margin: 28px 0 6px; color: #232052; }
+  .updated { color: #6b7280; font-size: 13px; margin-bottom: 24px; }
+  .note { background: #f2f6fb; border-radius: 10px; padding: 12px 16px; }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  footer { margin-top: 40px; font-size: 13px; color: #6b7280; }
+</style>
+</head>
+<body>
+
+<h1>PinShare プライバシーポリシー</h1>
+<p class="updated">最終更新日：2026年8月3日</p>
+
+<p>PinShare（以下「本アプリ」）は、地図にピンを立てて共有するアプリです。
+本ポリシーは、本アプリが取り扱う情報と、その利用目的を説明するものです。
+本ポリシーは iOS 版・Android 版の両方に適用されます。</p>
+
+<h2>収集する情報</h2>
+<ul>
+  <li><strong>アカウント情報</strong>：メールアドレス（ログイン機能のため。Firebase Authentication で管理）</li>
+  <li><strong>投稿内容</strong>：ピンの名前・メモ・カテゴリ・位置（緯度経度）・写真・動画・コメント・いいね等の操作（Cloud Firestore / Firebase Storage に保存）</li>
+  <li><strong>プロフィール</strong>：表示名・アカウントID・自己紹介・アイコン画像（設定した場合）</li>
+  <li><strong>メッセージ</strong>：利用者どうしのやりとり（本文・添付した写真）</li>
+</ul>
+<p>端末のGPS位置情報は「現在地へ移動」を押したときに<strong>地図を動かすためだけ</strong>に
+使用し、保存・送信はしません。ピンの位置は、あなたが地図上で選んだ場所です。</p>
+
+<h2>写真の位置情報（Exif）について</h2>
+<div class="note">
+投稿・送信する写真は保存時に縮小・再エンコードされ、
+<strong>撮影時の位置情報（Exif GPS）は取り除かれます</strong>。
+自宅などの位置が写真データから漏れることはありません。
+</div>
+
+<h2>外部サービス</h2>
+<ul>
+  <li><strong>Firebase（Google）</strong>：認証・データ保存・写真の保存</li>
+  <li><strong>Google マップ / Google Places / Google Routes</strong>：地図表示、お店情報（★評価・営業状況など）、経路の所要時間の取得。お店情報の表示には「評価: Google」と出典を明記しています</li>
+  <li><strong>Apple マップ</strong>（iOS版）：地図表示・経路の所要時間</li>
+  <li><strong>OpenStreetMap</strong>（Android版のフォールバック時）：地図表示</li>
+</ul>
+<p>これらのサービスには、機能の提供に必要な範囲の情報（検索語・座標など）が送信されます。</p>
+
+<h2>公開範囲</h2>
+<ul>
+  <li>ピン・ルートは作成時に「公開／自分だけ」を選べます。<strong>公開を選んだものだけ</strong>が他の利用者に表示されます（既定は「自分だけ」）。</li>
+  <li>公開範囲はあとから変更できます。投稿は削除、または「しまう」で一覧から外せます。</li>
+  <li>特定の相手にだけ投稿を見せない設定、相手のブロック・ミュートができます。</li>
+</ul>
+
+<h2>安全のための仕組み</h2>
+<p>不適切な投稿は、投稿の詳細画面から通報できます。通報された投稿は管理者が確認し、
+必要に応じて削除します。利用者はいつでも他の利用者をブロックできます。</p>
+
+<h2>情報の第三者提供</h2>
+<p>法令に基づく場合を除き、収集した情報を第三者に販売・提供することはありません。</p>
+
+<h2>データの削除</h2>
+<p>アプリ内から投稿の削除・ログアウトができます。
+アカウントの削除（投稿・写真・プロフィールを含む全データの消去）もアプリ内から行えます。
+うまくいかない場合は下記の連絡先までご連絡ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>tak20250211@gmail.com</p>
+
+<footer>PinShare / 開発者：辻谷 崇</footer>
+
+</body>
+</html>
